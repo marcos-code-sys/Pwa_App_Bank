@@ -13,7 +13,7 @@ It provides a dynamic user experience with features like real-time transaction u
 
 ## 📱 How to Use
 
-1.  **Access the Live Version:** [Click here to open TechBank](https://marcossoftwareengineering.github.io/Pwa_App_Bank/) *(Update this link after deploying to GitHub Pages)*
+1.  **Access the Live Version:** [Click here to open TechBank](https://marcos-code-sys.github.io/Pwa_App_Bank/) *(Update this link after deploying to GitHub Pages)*
 2.  **Simulate Transactions:** Use the quick action buttons (**Pix**, **Pagar**, **Empréstimo**, **Recarga**) to open the modal and add new transactions.
 3.  **Toggle Privacy:** Click the eye icon next to the balance to hide or show your total amount.
 4.  **Change Theme:** Use the moon/sun icon in the header to switch between Light and Dark mode.
